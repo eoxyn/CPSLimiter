@@ -15,6 +15,12 @@ Unlike standard click-limiting plugins that rely on unstable packet wrappers or 
 * **Mining & Block Breaking Balance**: Automatically decrements the active click count when a block is broken (`BlockBreakEvent`), preventing legitimate mining/digging actions from false flagging or hitting the PvP click limits.
 * **Silent Enforcement**: Silently cancels extra clicks, block placements, and damage events over the limit without annoying players with kicks or chat spam.
 
+Permissions & Commands
+/cpslimiter reload - Reloads the configuration file.
+Permission: cpslimiter.admin
+Bypassing limits:
+Permission: cpslimiter.bypass (Players with this permission are exempt from click limiting).
+
 ## Configuration (`config.yml`)
 
 ```yaml
@@ -28,3 +34,4 @@ settings:
 
   # Maximum allowed Right-Click CPS (block placing / interactions)
   right-click-limit: 20
+
